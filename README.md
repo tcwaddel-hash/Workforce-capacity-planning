@@ -2,7 +2,7 @@
 
 An integrated workforce planning workbook that connects long-range capacity planning to interval-level staffing and schedule validation. It demonstrates how a monthly headcount requirement translates into staffing coverage throughout the operating day.
 
-**[⬇ Download the complete Excel workforce planning model (.xlsx)](https://raw.githubusercontent.com/tcwaddel-hash/Workforce-capacity-planning/main/Capacity%20Plan%2C%20workload%2C%20Erlang%2C%20Scheduling.xlsx)**
+**[Open Excel Workforce Planning Model (.xlsx) — OneDrive](https://1drv.ms/x/c/784c99fb92abe975/IQCPvZ3mFcSnSYHebiRn0dlSARhaFKyvR9ARViDkmOfxnFw?e=7sFv7P)**
 
 ## Planning workflow
 
